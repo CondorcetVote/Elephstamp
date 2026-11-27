@@ -34,10 +34,15 @@ jobs:
       - name: Setup PHP
         uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
         with:
-          php-version: '8.5'
+          php-version: '8.6'
           extensions: mbstring
           coverage: none
           tools: box:4.7.0
+
+      # Built with the newest PHP, but the PHAR must keep running on the
+      # oldest one composer.json allows: resolve the dependencies for it.
+      - name: Resolve dependencies for the minimum supported PHP
+        run: composer config platform.php 8.5.0
 
       # The version shown by `elephstamp --version` comes from Composer's
       # installed.php, which records the root version given here.

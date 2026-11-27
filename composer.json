@@ -22,9 +22,9 @@
         "ext-curl": "Recommended: faster concurrent requests to calendars, block explorers and nodes, with HTTP/2. Without it, the Symfony HTTP client falls back to PHP streams."
     },
     "require-dev": {
-        "pestphp/pest": "^5.1",
+        "pestphp/pest": "^5.3",
         "friendsofphp/php-cs-fixer": "^3.95",
-        "phpstan/phpstan": "^2.2",
+        "phpstan/phpstan": "^2.3",
         "julien-boudry/php-reference": "^0.7.0"
     },
     "license": "MIT",

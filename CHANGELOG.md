@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### Changed
+
+- The Docker image now runs PHP 8.6 (it was PHP 8.5). The PHAR and the
+  library still support PHP 8.5 and are now also tested on PHP 8.6.
+
 ## [1.6.0] — 2026-10-28
 
 This release aligns the parser with the fixes shipped in
